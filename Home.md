@@ -5,10 +5,10 @@ I'm a passionate web developer student eager to explore the exciting world of we
 
 
 # Table of contents
-<a href="#installation">Installation</a></br></br>
-<a href="#usage">Usage</a></br></br>
-<a href="#contributing">Contributing</a></br></br>
-<a href="#Credits">Credits</a></br></br>
+<a href="#installation">Installation</a><br>
+<a href="#usage">Usage</a><br>
+<a href="#contributing">Contributing</a><br>
+<a href="#Credits">Credits</a><br>
 <a href="#license">License</a>
 
 # Installation
@@ -26,10 +26,10 @@ I'm a passionate web developer student eager to explore the exciting world of we
 2. *Contributors*: List:
 [Contributor1](http://Contributor1.github.com)
 Role: Frontend Developer
-Contributions: UI design, user experience improvements, and feature implementations.</br>
+Contributions: UI design, user experience improvements, and feature implementations.<br>
 [Contributor2](http://Contributor2.github.com)
 Role: Backend Developer
-Contributions: API development, database management, and server configuration.</br>
+Contributions: API development, database management, and server configuration.<br>
 [Contributor3](http://Contributor3.github.com)
 Role: Tester/Quality Assurance
 Contributions: Bug reporting, testing new features, and ensuring code quality.
